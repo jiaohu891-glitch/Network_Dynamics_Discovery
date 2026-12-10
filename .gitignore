@@ -1,0 +1,32 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# IDE and local machine files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Credentials and local environment configuration
+.env
+.env.*
+!.env.example
+
+# Large model checkpoints. Distribute these through a model hosting service.
+/saved_model_train_on_exist_oneNODE_new_hypernet_NP_multidim_11sys+3sys.pkl
+/saved_model_finetuned_*.pkl
+/transformer_sr/jupyter/weights/
+
+# Generated training and evaluation artifacts
+/eval_oneNODE_epoch_*.png
+/nonorminandout_oneNODE_epoch_*.png
+/pretrain_knowledge_eq_*.csv
+/search_2nd_phase/eq_str_*.csv
+/saved_model_*.pkl
+/decay_diffusion_full*
