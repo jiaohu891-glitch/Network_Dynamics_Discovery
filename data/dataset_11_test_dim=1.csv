@@ -1,0 +1,12 @@
+no,f_eq_str_0,g_eq_str_0,eq_type,state
+0,0, -1*x_1_0+1*x_2_0,Heat,TRUE
+10, -0.197539877868995*x_1_0*(x_1_0-5.631)*(x_1_0-0.899)+0.147,x_1_0*x_2_0/(0.937*x_1_0 + 0.129*x_2_0 + 5.932),Mutualistic,TRUE
+20,-1.374*x_1_0**1.0,x_2_0**2.0/(x_2_0**2.0 + 1),Gene,TRUE
+30, -2.52*x_1_0,x_2_0*(1 - x_1_0),Epidemic,TRUE
+40, -x_1_0,exp(1.0*x_2_0)/(exp(1.0*x_2_0) + 20.),Neural,TRUE
+50,-x_1_0**3,x_2_0,Population,TRUE
+60,x_1_0*(0.7 - 1.0*x_1_0), -x_1_0*x_2_0,Lotka_Volterra,TRUE
+70, -3.479*x_1_0+4.717*TANH(x_1_0),tanh(x_2_0),Excitation,TRUE
+80,5,7.0*sin(x_1_0-x_2_0),Kuramoto,TRUE
+90,1.100*x_1_0*(1 - x_1_0**2),1.0*x_1_0*x_2_0/(x_2_0 + 1),Mutualistic2,TRUE
+100,-x_1_0**3 + x_1_0,x_1_0*x_2_0/(x_2_0 + 1),Plant,TRUE
