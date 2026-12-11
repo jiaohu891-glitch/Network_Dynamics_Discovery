@@ -6,7 +6,6 @@ This repository contains code for pretraining a dual-branch neural operator on n
 
 - `NP_FoundationModel_multidim_trainonexist_new_hypernet_multidim.py` implements pretraining.
 - `NP_FoundationModel_multidim_test_nonorminandout_oneNODE_new_hypernet_NEW.py` contains downstream evaluation and fine-tuning utilities.
-- `run_decay_diffusion_full.py` runs the decay-diffusion downstream workflow.
 - `data/dataset_dim=1_22000.csv` and `data/dataset_dim=2_6000.csv` contain the one- and two-dimensional equation libraries.
 - `configs/Simulation_config.yaml` contains simulation settings, including graph and time-grid configuration.
 - The downstream scripts expect the pretrained checkpoint `saved_model_train_on_exist_oneNODE_new_hypernet_NP_multidim_11sys+3sys.pkl`. It is approximately 2.29 GB and is excluded from Git. Download it from the project model release and place it at the repository root before running downstream evaluation. **Model download URL: to be added before publication.**
@@ -14,7 +13,7 @@ This repository contains code for pretraining a dual-branch neural operator on n
 
 ## Pretraining data and procedure
 
-The equation libraries contain 22,000 one-dimensional and 6,000 two-dimensional equation records. The training configuration sets the default number of epochs to 500 and batch size to 32.
+The equation libraries contain 22,000 one-dimensional quation records. The training configuration sets the default number of epochs to 500 and batch size to 32.
 
 For each record in an epoch, the training code samples one graph topology for its batch, samples initial states for the graph nodes, and numerically integrates the resulting coupled system. It retries a failed simulation with newly sampled initial states up to five times. The trajectories are generated during training rather than stored as a fixed trajectory dataset. If every equation record succeeds in every epoch, the upper bound is 14 million generated trajectories across both libraries (11 million from the one-dimensional library). Actual counts are lower when simulations fail after retries. The five topology types are sampled across batches; each equation is not systematically simulated once under every topology.
 
